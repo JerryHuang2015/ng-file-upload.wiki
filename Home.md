@@ -1,3 +1,3 @@
 Welcome to the angular-file-upload wiki!
 
-* [node.js example](node-js-example.md)
+* [node.js example](https://github.com/danialfarid/angular-file-upload/wiki/node.js-example)
