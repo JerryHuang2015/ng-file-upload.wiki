@@ -1,4 +1,13 @@
 ```
+var multipart = require('connect-multiparty');
+
+app.use(multipart({
+	uploadDir: config.tmp
+}));
+```
+
+
+
 /**
  * Create file upload
  */
