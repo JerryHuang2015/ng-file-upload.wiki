@@ -20,8 +20,9 @@ exports.create = function (req, res, next) {
 		, uploadPath = path.normalize(cfg.data + '/uploads')
 		, file = req.files.file;
 
-        console.log(file.name);
-	console.log(uploadPath);
+        console.log(file.name); //original name
+        console.log(file.path); //tmp path (ie: /tmp/12345-xyaz.png)
+	console.log(uploadPath); //uploads directory: /home/user/data/uploads
 };
 
 ```
