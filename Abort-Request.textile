@@ -1,0 +1,27 @@
+For abort request use ng-click like
+
+<pre><code><button ng-click="abort()">abort</button></code></pre>
+
+<pre><code>
+$scope.onFileSelect = function($files) {
+    for (var i=0; i<$files.length; i++) {
+        var file = $files[i];
+        $scope.upload = $upload.upload({
+            url: 'path/to/server',
+            method: 'PUT', // or 'POST',
+            file: file
+        }).progress(function(evt) {
+            console.log(parseInt(100.00 * evt.loaded / evt.total) + '%');
+        }).success(function(response, status, headers, config) {
+            // do something
+        }).error(function(response, status, headers, config) {
+            // do something
+        }).xhr(function(xhr) {
+            // to abort, use ng-click like: ng-click="abort()"
+            $scope.abort = function() {
+                xhr.abort();
+            };
+        });
+    }
+}
+</code></pre>
