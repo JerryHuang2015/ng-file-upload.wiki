@@ -22,3 +22,12 @@ for (var i = 0; i < $files.length; i++) {
       }
   }
 ```
+
+so, here my aim is to save data in a model with the attachment fields in it as per [paperclip](https://github.com/thoughtbot/paperclip).
+Let us consider I want to save user with his image and the respective model is defined as 
+```
+user_id : integer
+name : string
+// other fields related to attachment are being merged by using paperclip migration
+
+```
