@@ -1,5 +1,7 @@
 ## Angular Code : ## 
-Showing below is the upload code for controller in Angularjs
+So here I am using Rails 4 with [paperclip](https://github.com/thoughtbot/paperclip) for attachments.
+>Showing below is the upload code for controller in Angularjs
+
 ```
 for (var i = 0; i < $files.length; i++) {
     var file = $files[i];
@@ -18,4 +20,5 @@ for (var i = 0; i < $files.length; i++) {
             fd.append('myEntity['+key+']', val);
         }
       }
+  }
 ```
