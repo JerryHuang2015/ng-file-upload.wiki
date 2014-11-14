@@ -34,7 +34,30 @@ Table : User
 
 ```
 
-say, here I save the attachment with name **image**
+so we can change the AngularJs controller code as 
+
+```
+for (var i = 0; i < $files.length; i++) {
+    var file = $files[i];
+    $scope.upload = $upload.upload({
+      url: 'server/upload/url',
+      method: 'POST',
+      data: {name : $scope.name},
+      file: file,
+      fileFormDataName: 'user[image]',
+      formDataAppender: function(fd, key, val) {
+        if (angular.isArray(val)) {
+            angular.forEach(val, function(v) {
+                fd.append('user['+key+']', v);
+            });
+        } else {
+            fd.append('user['+key+']', val);
+        }
+      }
+  }
+```
+
+Here I save the attachment with name **image**
 Lets have a look on our controller code for Rails : 
 ```
 class UserController < ApplicationController
