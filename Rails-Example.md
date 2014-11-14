@@ -26,8 +26,31 @@ for (var i = 0; i < $files.length; i++) {
 so, here my aim is to save data in a model with the attachment fields in it as per [paperclip](https://github.com/thoughtbot/paperclip).
 Let us consider I want to save user with his image and the respective model is defined as 
 ```
-user_id : integer
-name : string
-// other fields related to attachment are being merged by using paperclip migration
+Table : User
+  user_id : integer
+  name : string
+  // other fields related to attachment are being 
+     merged by using paperclip migration
+
+```
+
+say here I save the attachment with name **image**
+Lets have a look on our controller code for Rails : 
+```
+class AdminController < ApplicationController
+  def saveUser
+    @user = Hotel.new(user_params)
+    if @user.save
+      render json: {success: true}
+    else
+      render json: @user.errors
+    end  
+  end  
+
+  private 
+    def user_params
+      params.require(:user).permit(:name, :image)
+    end 
+end
 
 ```
