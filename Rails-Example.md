@@ -1,4 +1,4 @@
-## Angular Code : ## 
+## Angular Code : 
 So here I am using Rails 4 with [paperclip](https://github.com/thoughtbot/paperclip) for attachments.
 >Showing below is the upload code for controller in Angularjs
 
@@ -34,10 +34,10 @@ Table : User
 
 ```
 
-say here I save the attachment with name **image**
+say, here I save the attachment with name **image**
 Lets have a look on our controller code for Rails : 
 ```
-class AdminController < ApplicationController
+class UserController < ApplicationController
   def saveUser
     @user = Hotel.new(user_params)
     if @user.save
@@ -54,3 +54,5 @@ class AdminController < ApplicationController
 end
 
 ```
+
+Thats it, We are done.
