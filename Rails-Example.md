@@ -44,8 +44,8 @@ for (var i = 0; i < $files.length; i++) {
       method: 'POST',
       data: {name : $scope.name},
       file: file,
-      fileFormDataName: 'user[image]',
       formDataAppender: function(fd, key, val) {
+        fd.append('user[image]', file, file.name);
         if (angular.isArray(val)) {
             angular.forEach(val, function(v) {
                 fd.append('user['+key+']', v);
