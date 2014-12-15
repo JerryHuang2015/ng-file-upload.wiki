@@ -10,8 +10,8 @@ for (var i = 0; i < $files.length; i++) {
       method: 'POST',
       data: mydata,//it is the data that's need to be sent along with image
       file: file,
+      fileFormDataName: 'myEntity[image]',//myEntity is the name of the entity in which image is saved and image is the name of the attachment
       formDataAppender: function(fd, key, val) {
-        fd.append('myEntity[image]', file, file.name);//myEntity is the name of the entity in which image is saved and 
         if (angular.isArray(val)) {
             angular.forEach(val, function(v) {
                 fd.append('myEntity['+key+']', v);
@@ -44,8 +44,8 @@ for (var i = 0; i < $files.length; i++) {
       method: 'POST',
       data: {name : $scope.name},
       file: file,
+      fileFormDataName: 'user[image]',
       formDataAppender: function(fd, key, val) {
-        fd.append('user[image]', file, file.name);
         if (angular.isArray(val)) {
             angular.forEach(val, function(v) {
                 fd.append('user['+key+']', v);
