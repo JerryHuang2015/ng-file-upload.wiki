@@ -3,6 +3,8 @@ So here I am using Rails 4 with [paperclip](https://github.com/thoughtbot/paperc
 >Showing below is the upload code for controller in Angularjs
 
 ```
+// it's better to describe which file this code should be saved like;
+// app/assets/javascripts/blabla1.js 
 for (var i = 0; i < $files.length; i++) {
     var file = $files[i];
     $scope.upload = $upload.upload({
@@ -25,7 +27,9 @@ for (var i = 0; i < $files.length; i++) {
 
 so, here my aim is to save data in a model with the attachment fields in it as per [paperclip](https://github.com/thoughtbot/paperclip).
 Let us consider I want to save user with his image and the respective model is defined as 
+
 ```
+// probably a scene from db/schema.rb:
 Table : User
   user_id : integer
   name : string
@@ -37,6 +41,7 @@ Table : User
 so we can change the AngularJs controller code as 
 
 ```
+// if i'm not wrong, this should be same as blabla1.js:
 for (var i = 0; i < $files.length; i++) {
     var file = $files[i];
     $scope.upload = $upload.upload({
@@ -60,6 +65,7 @@ for (var i = 0; i < $files.length; i++) {
 Here I save the attachment with name **image**
 Lets have a look on our controller code for Rails : 
 ```
+// let me guess, /app/controllers/user_controller.rb
 class UserController < ApplicationController
   def saveUser
     @user = Hotel.new(user_params)
