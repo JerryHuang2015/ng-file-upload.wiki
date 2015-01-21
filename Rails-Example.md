@@ -44,23 +44,24 @@ so we can change the AngularJs controller code as
 ``` javascript
 // if i'm not wrong, this should be same as blabla1.js:
 for (var i = 0; i < $files.length; i++) {
-    var file = $files[i];
-    $scope.upload = $upload.upload({
-      url: 'server/upload/url',
-      method: 'POST',
-      data: {name : $scope.name},
-      file: file,
-      fileFormDataName: 'user[image]',
-      formDataAppender: function(fd, key, val) {
-        if (angular.isArray(val)) {
-            angular.forEach(val, function(v) {
-                fd.append('user['+key+']', v);
-            });
-        } else {
-            fd.append('user['+key+']', val);
-        }
-      }
-  }
+	var file = $files[i];
+	$scope.upload = $upload.upload({
+		url: 'server/upload/url',
+		method: 'POST',
+		data: {name : $scope.name},
+		file: file,
+		fileFormDataName: 'user[image]',
+		formDataAppender: function(fd, key, val) {
+			if (angular.isArray(val)) {
+				angular.forEach(val, function(v) {
+					fd.append('user['+key+']', v);
+				});
+			} else {
+				fd.append('user['+key+']', val);
+			}
+		}
+	});
+}
 ```
 
 Here I save the attachment with name **image**
