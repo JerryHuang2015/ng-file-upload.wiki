@@ -5,3 +5,5 @@ Welcome to the angular-file-upload wiki!
 * [Rails example](https://github.com/danialfarid/angular-file-upload/wiki/Rails-Example)
 
 * [PHP example](https://github.com/danialfarid/angular-file-upload/wiki/PHP-Example)
+
+* [Spring mvc example](https://github.com/danialfarid/angular-file-upload/wiki/spring-mvc-example)
