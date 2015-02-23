@@ -86,4 +86,28 @@ end
 
 ```
 
-Thats it, We are done.
+Thats it, We are done. 
+
+
+***
+
+## Rails 4 and Angular File Upload 3 : 
+
+In the newest version of Angular File Upload (version 3 at the time of this writing), you should now use the `fields` options to send extra attributes, so you no longer need to use `formDataAppender`. To use the example above, this is how it should looks like now : 
+
+```javascript
+$scope.upload = function (files) {
+    for (var i = 0; i < files.length; i++) {
+        var file = files[i];
+        $scope.upload = $upload.upload({
+            url: 'server/upload/url',
+            method: 'POST',
+            fields: { 'user[name]': $scope.name }
+            file: file,
+            fileFormDataName: 'user[image]'
+        });
+    }
+}
+```
+
+NOTE : This works on [CarrierWave](https://github.com/carrierwaveuploader/carrierwave), [Paperclip](https://github.com/thoughtbot/paperclip) and [Dragonfly](https://github.com/markevans/dragonfly) as far as I could test.
