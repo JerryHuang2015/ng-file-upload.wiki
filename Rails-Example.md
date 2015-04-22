@@ -102,7 +102,7 @@ $scope.upload = function (files) {
         $scope.upload = $upload.upload({
             url: 'server/upload/url',
             method: 'POST',
-            fields: { 'user[name]': $scope.name }
+            fields: { 'user[name]': $scope.name },
             file: file,
             fileFormDataName: 'user[image]'
         });
