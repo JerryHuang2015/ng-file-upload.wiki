@@ -1,6 +1,6 @@
 Contributed by [PhilCowart](https://github.com/PhilCowart)
 ```js
-$upload.upload({
+Upload.upload({
     url: 'api/upload-image.php', 
     headers: {'Content-Type': file.type},
     method: 'POST',
