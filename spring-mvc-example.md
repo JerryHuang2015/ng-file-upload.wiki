@@ -1,6 +1,6 @@
 ## client side
 
-     $upload.upload({
+     Upload.upload({
             url: 'upload',
             data: {'username': 'zouroto'}, // additional data to send
             file: file
