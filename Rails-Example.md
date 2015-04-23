@@ -7,7 +7,7 @@ So here I am using Rails 4 with [paperclip](https://github.com/thoughtbot/paperc
 // app/assets/javascripts/blabla1.js 
 for (var i = 0; i < $files.length; i++) {
 	var file = $files[i];
-	$scope.upload = $upload.upload({
+	$scope.upload = Upload.upload({
 		url: 'server/upload/url',
 		method: 'POST',
 		data: mydata,//it is the data that's need to be sent along with image
@@ -45,7 +45,7 @@ so we can change the AngularJs controller code as
 // if i'm not wrong, this should be same as blabla1.js:
 for (var i = 0; i < $files.length; i++) {
 	var file = $files[i];
-	$scope.upload = $upload.upload({
+	$scope.upload = Upload.upload({
 		url: 'server/upload/url',
 		method: 'POST',
 		data: {name : $scope.name},
@@ -99,7 +99,7 @@ In the newest version of Angular File Upload (version 3 at the time of this writ
 $scope.upload = function (files) {
     for (var i = 0; i < files.length; i++) {
         var file = files[i];
-        $scope.upload = $upload.upload({
+        $scope.upload = Upload.upload({
             url: 'server/upload/url',
             method: 'POST',
             fields: { 'user[name]': $scope.name },
