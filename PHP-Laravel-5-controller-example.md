@@ -1,5 +1,8 @@
-`    
-    <?php namespace App\Http\Controllers;
+A simple upload handler; validates that the file is an image. 
+
+Requires that a folder called "uploades" is made in the /storage, with the usual Write permissions.
+
+`    <?php namespace App\Http\Controllers;
     
     use App\Http\Requests;
     use App\Http\Controllers\Controller;
