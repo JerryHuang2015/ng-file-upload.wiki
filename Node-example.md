@@ -1,4 +1,4 @@
-This example uses [Express 4.0](http://expressjs.com/) and [connect-multiparty](https://github.com/andrewrk/connect-multiparty) (which implements [Multiparty](https://github.com/andrewrk/node-multiparty) ) middleware that allows access to `req.files.file`
+This example uses [Express 4.0](http://expressjs.com/) and [connect-multiparty](https://github.com/andrewrk/connect-multiparty) (which implements [Multiparty](https://github.com/andrewrk/node-multiparty)) middleware that allows access to `req.files.file`
 
 ### Angular 
 ```
