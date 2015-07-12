@@ -1,4 +1,4 @@
-Sample direct S3 upload using Node to generate policy and signature
+Simple direct S3 upload with using Node to generate policy and signature
 
 ### HTML
 ```HTML
@@ -47,7 +47,7 @@ $scope.onFileSelect = function(files) {
 
 ```
 
-### Node.JS
+### Node
 
 ```javascript
 
@@ -64,7 +64,7 @@ exports.signing = function(req, res) {
 
     var readType = 'private';
 
-    var expiration = moment().add(5, 'm').toDate(); 15 minutes
+    var expiration = moment().add(5, 'm').toDate(); //15 minutes
 
     var s3Policy = {
         'expiration': expiration,
