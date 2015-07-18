@@ -71,8 +71,12 @@ exports.signing = function(req, res) {
         'conditions': [{
                 'bucket': aws.bucket
             },
-            ['starts-with', '$key', path], {
+            ['starts-with', '$key', path], 
+            {
                 'acl': readType
+            },
+            {
+              'success_action_status': '201'
             },
             ['starts-with', '$Content-Type', request.type],
             ['content-length-range', 2048, 10485760], //min and max
@@ -94,7 +98,8 @@ exports.signing = function(req, res) {
             acl: readType,
             policy: base64Policy,
             signature: signature,
-            'Content-Type': request.type
+            'Content-Type': request.type,
+            success_action_status: 201
         }
     };
     res.jsonp(credentials);
