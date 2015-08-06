@@ -2,7 +2,7 @@
 
      Upload.upload({
             url: 'upload',
-            data: {'username': 'zouroto'}, // additional data to send
+            fields: {'username': 'zouroto'}, // additional data to send
             file: file
         }).progress(function (evt) {
             var progressPercentage = parseInt(100.0 * evt.loaded / evt.total);
