@@ -26,7 +26,7 @@ $scope.onFileSelect = function(files) {
                     },
                     fields: result.fields, //credentials
                     method: 'POST',
-                    file: files
+                    file: files[0]
                 }).progress(function(evt) {
                     console.log('progress: ' + parseInt(100.0 * evt.loaded / evt.total));
                 }).success(function(data, status, headers, config) {
