@@ -2,7 +2,7 @@ This example uses [Express 4.0](http://expressjs.com/) and [connect-multiparty](
 
 ### Angular 
 ```
-$upload.upload({
+Upload.upload({
   url: 'api/user/uploads',
   method: 'POST',
   data: data // Any data needed to be submitted along with the files
