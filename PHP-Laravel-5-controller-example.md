@@ -1,6 +1,6 @@
 A simple upload handler; validates that the file is an image. 
 
-Requires that a folder called "uploades" is made in the /storage, with the usual Write permissions.
+Requires that a folder called "uploads" is made in the /storage, with the usual Write permissions.
 
 ```php
 namespace App\Http\Controllers;
