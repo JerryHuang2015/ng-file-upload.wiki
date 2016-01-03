@@ -38,7 +38,7 @@
         <property name="maxUploadSize" value="5000000"/>
     </bean>
 
-## Maven
+## maven
         <dependency>
             <groupId>commons-fileupload</groupId>
             <artifactId>commons-fileupload</artifactId>
