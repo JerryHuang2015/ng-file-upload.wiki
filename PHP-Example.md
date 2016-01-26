@@ -1,6 +1,6 @@
 Contributed by [PhilCowart](https://github.com/PhilCowart) and [JaisonErick](https://github.com/jaisonerick)
 
-Often sending data to the server, along with the file itself, is needed. Using PHP you'll often use the `$_FILES` global to get the file itself and the `$_POST` global to get the other fields values. Here are two examples using ng-file-upload to send files to PHP backed scripts.
+Often sending data to the server, along with the file itself, is needed. Using PHP you'll often use the `$_FILES` global to get the file itself and the `$_POST` global to get the other fields values. Here are two examples using ng-file-upload to send files to PHP backend scripts.
 
 ## Sending arrays as fields
 
