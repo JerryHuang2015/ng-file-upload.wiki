@@ -38,10 +38,10 @@ You can handle the data on the backend like this:
 Sometimes you need to send multiple objects to the server along with the file itself. Something like this in HTML:
 
 ```html
-<input type="text" name="contact[0][email]" />
+<input type="text" name="contact[0][name]" />
 <input type="text" name="contact[0][email]" />
 <input type="text" name="contact[1][name]" />
-<input type="text" name="contact[1][name]" />
+<input type="text" name="contact[1][email]" />
 <input type="file" name="file" />
 ```
 
