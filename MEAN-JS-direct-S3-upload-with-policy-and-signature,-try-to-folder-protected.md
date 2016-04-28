@@ -106,3 +106,10 @@ exports.signing = function(req, res) {
 };
 
 ```
+
+
+```javascript
+Server Route
+  app.route('api/shop/upload').all(shopsPolicy.isAllowed)
+  .post(shops.clientUpload);
+```
